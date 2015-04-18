@@ -2,6 +2,6 @@ Welcome to the windows-checkip-reversesshtunneling wiki!
 
 Da4a ip  
 192.168.1.1  
-192.168.1.100  
+192.168.1.100 receiver skyway nano2    
 192.168.1.103 Komp  
-receiver skyway nano2  
+ssh -p 12341 papa@1.1.1.1 -L 2100:127.0.0.1:2022  
